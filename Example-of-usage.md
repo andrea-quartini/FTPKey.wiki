@@ -1,4 +1,4 @@
-This is the FTPKey usage documentation:
+This is the complete FTPKey methods list:
 
 ```C#
 using (FTPKey.Client client = new FTPKey.Client("127.0.0.1", 21, "username", "password", "remotefolder", FTPKey.ConnectionProtocol.Ftp, FTPKey.EncryptionType.None))
