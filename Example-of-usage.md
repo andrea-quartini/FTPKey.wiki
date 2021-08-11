@@ -13,7 +13,7 @@ using (FTPKey.Client client = new FTPKey.Client("127.0.0.1", 21, "username", "pa
     }
 
     // Download file
-    client.DownloadFile("test.txt", "E:\\TempFtpDownload\\Prova.txt", false);
+    client.DownloadFile("test.txt", "E:\\test.txt", false);
 
     // Download file stream
     using (Stream localFileStream = File.Open("E:\\test.txt", FileMode.Open, FileAccess.Write))
